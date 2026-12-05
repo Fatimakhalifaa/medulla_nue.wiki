@@ -126,7 +126,7 @@ python3 apply_pot.py <file>.root --map <map>.txt --summaries pot_out --apply    
 ```
 Use the full map to correct every sample in the file, or the one-line map for a single sample. The script prints one line per directory as it goes.
 
-## 4. Verify and record
+#### 4. Verify and record
 ```bash
 python3 apply_pot.py <file>.root --map <map>.txt --summaries pot_out   # every directory should say "already scaled"
 python3 pot_table.py pot_out pot_corrections.txt                      # old POT, scale, corrected POT per sample
@@ -134,7 +134,9 @@ python3 pot_table.py pot_out pot_corrections.txt                      # old POT,
 
 > [!NOTE]
 > Apply the correction once. The `pot_scaled` marker prevents a second application, and `pot_scale = 1.0` stays in to_gundam.
+>
 > CVEXT and Detector variations are corrected before `run_systematics`. 
+>
 > Data and off-beam are not corrected, because the test needs MC truth.
 
 # **Run Systematics**
