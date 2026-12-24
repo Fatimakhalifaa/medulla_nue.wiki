@@ -88,6 +88,10 @@ nohup ./run_pot_all.sh > run_pot_all.log 2>&1 &
 **A single sample** (keep the quotes around `name=glob`):
 
 ```bash
+# spack env 
+. /cvmfs/larsoft.opensciencegrid.org/spack-v0.22.0-fermi/setup-env.sh
+spack load /hljl7gy
+
 mkdir -p pot_out
 
 nohup python3 -u pot_check.py --max-files 0 --workers 8 --add "<name>=<glob>" \
